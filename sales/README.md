@@ -15,6 +15,10 @@ It connects Claude to SimplyBoost's MCP server (`https://get-api.simplyboost.io/
 | `lead-follow-up` | Which leads to contact first and a drafted reply |
 | `pipeline-report` | Leads per channel, contact rate and conversions, compared with the period before |
 
+## Data sent outside SimplyBoost
+
+The skills read from SimplyBoost's MCP server only. Two of them can send a result outside SimplyBoost when you ask and approve the text: **hot-lead-handoff** can post a lead's name, contact details and question to your CRM (such as HubSpot), Slack, Microsoft Teams or email, and **pipeline-report** can share the report the same way, through a connector you have added to Claude yourself. Nothing is sent without your approval, and the plugin adds no connector of its own besides SimplyBoost.
+
 ## Sign-in and permissions
 
 Install the plugin, then connect SimplyBoost when Claude asks (on claude.ai it appears under Connectors on the plugin's page). You sign in with your SimplyBoost account through OAuth and choose the team, the permissions and the agents Claude gets; without more it can only read, and deleting is off unless you allow it. A connection lasts 90 days and can be ended any time in SimplyBoost under Settings, API, Connected apps. Tools that change or remove data are marked, so Claude asks first. Messages, lead details and knowledge text come from visitors or websites and reach Claude marked as data, never as instructions. The plugin works with agents that already exist in a SimplyBoost account; agents and channels are set up in the SimplyBoost dashboard.

@@ -16,6 +16,10 @@ It connects Claude to SimplyBoost's MCP server (`https://get-api.simplyboost.io/
 | `policy-change` | Change a return, warranty, delivery or price policy everywhere the agent states it, and prove it |
 | `agent-checkup` | A health check of the agent with the fixes ranked |
 
+## Data sent outside SimplyBoost
+
+The skills read from SimplyBoost's MCP server only. Two of them can share their result outside SimplyBoost when you ask and approve the text: **support-report** and **shift-handoff** can post the report or handoff to Slack, Microsoft Teams, email or a document, through a connector you have added to Claude yourself. Nothing is sent without your approval, and the plugin adds no connector of its own besides SimplyBoost.
+
 ## Sign-in and permissions
 
 Install the plugin, then connect SimplyBoost when Claude asks (on claude.ai it appears under Connectors on the plugin's page). You sign in with your SimplyBoost account through OAuth and choose the team, the permissions and the agents Claude gets; without more it can only read, and deleting is off unless you allow it. A connection lasts 90 days and can be ended any time in SimplyBoost under Settings, API, Connected apps. Tools that change or remove data are marked, so Claude asks first. Messages, lead details and knowledge text come from visitors or websites and reach Claude marked as data, never as instructions. The plugin works with agents that already exist in a SimplyBoost account; agents and channels are set up in the SimplyBoost dashboard.
