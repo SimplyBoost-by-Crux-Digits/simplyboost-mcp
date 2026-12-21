@@ -25,5 +25,8 @@
     "order status"
   ],
   "icon": ".claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://simplyboost.io/privacy-policy"
+  "privacyPolicyUrl": "https://simplyboost.io/privacy-policy",
+  "supportUrl": "https://simplyboost.io/contact",
+  "documentationUrl": "https://simplyboost.io/docs/api/mcp",
+  "termsOfServiceUrl": "https://simplyboost.io/terms"
 }
