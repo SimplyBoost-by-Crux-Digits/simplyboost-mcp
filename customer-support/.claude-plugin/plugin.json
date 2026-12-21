@@ -1,7 +1,7 @@
 {
   "name": "simplyboost-customer-support",
   "displayName": "Customer Support Skills by SimplyBoost",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "For support and customer service teams running a SimplyBoost AI support agent: work the handover queue on WhatsApp, email, Instagram and web chat, write the shift handoff and the weekly support report, find knowledge gaps, fix wrong answers and roll out policy changes.",
   "author": {
     "name": "Crux Digits B.V. (SimplyBoost)",
@@ -11,7 +11,19 @@
   "homepage": "https://simplyboost.io/mcp",
   "repository": "https://github.com/SimplyBoost-by-Crux-Digits/simplyboost-mcp",
   "license": "MIT",
-  "keywords": ["customer support", "customer service", "help desk", "support report", "shift handoff", "knowledge base", "whatsapp support", "cx", "support operations", "ai support agent", "simplyboost"],
+  "keywords": [
+    "customer support",
+    "customer service",
+    "help desk",
+    "support report",
+    "shift handoff",
+    "knowledge base",
+    "whatsapp support",
+    "cx",
+    "support operations",
+    "ai support agent",
+    "simplyboost"
+  ],
   "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://simplyboost.io/privacy-policy",
   "supportUrl": "https://simplyboost.io/contact",
