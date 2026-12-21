@@ -14,14 +14,27 @@ https://get-api.simplyboost.io/api/v1/mcp
 
 Transport: Streamable HTTP. Sign-in: OAuth 2.1 (your assistant opens a SimplyBoost consent screen),
 or an API token sent as `Authorization: Bearer sb_live_…`. The Growth, Pro and Enterprise plans
-include it, and a team owner connects it. Full guide: <https://simplyboost.io/docs/api/mcp>.
+include it, and a team owner connects it. During the free trial you can connect by signing in
+(not with a token): the connection can read, ask your agents, work conversations and add
+knowledge, up to 500 tool calls a day. Full guide: <https://simplyboost.io/docs/api/mcp>.
 
 ## Connect
 
 **Claude** (claude.ai and the desktop app): Settings → Connectors → Add custom connector, paste the
 address above, then sign in.
 
-**Claude Code**
+**Claude plugin** (the server plus five skills: weekly review, lead follow-up, fixing missing answers,
+testing an agent, getting started). Claude Code:
+
+```bash
+claude plugin marketplace add SimplyBoost-by-Crux-Digits/simplyboost-mcp
+claude plugin install simplyboost@simplyboost
+```
+
+On claude.ai and the desktop app: Customize → Plugins → Add → Add marketplace →
+`SimplyBoost-by-Crux-Digits/simplyboost-mcp`. The plugin lives in [`claude/`](./claude).
+
+**Claude Code** (server only)
 
 ```bash
 claude mcp add --transport http simplyboost https://get-api.simplyboost.io/api/v1/mcp
@@ -51,13 +64,19 @@ permissions and chatbots, and send it as a header, for example
 | `get_usage` | Messages used this billing period against the plan's limit | `account:read` |
 | `list_chatbots`, `get_chatbot` | The AI agents this connection may use | `chatbots:read` |
 | `send_message` | Ask an AI agent a question as a visitor would; counts toward the plan's messages | `conversations:write` |
-| `list_conversations`, `get_conversation`, `list_messages` | Conversations on every channel (web, WhatsApp, Instagram, Messenger, email, API) | `conversations:read` |
-| `take_over_conversation`, `reply_to_conversation`, `hand_back_to_chatbot`, `resolve_conversation` | Answer a visitor yourself and hand back to the AI agent | `conversations:write` |
+| `get_performance_summary` | How an AI agent did over the last days: conversations per channel, leads, handovers, unanswered questions | `chatbots:read` |
+| `list_channels`, `get_agent_settings` | Where an AI agent answers (website, WhatsApp, Messenger, Instagram, email, Teams, phone) and how it is set up (read only) | `chatbots:read` |
+| `list_conversations`, `get_conversation`, `list_messages` | Conversations on every channel (web, WhatsApp, Instagram, Messenger, email, Teams, API) | `conversations:read` |
+| `search_conversations`, `export_conversations` | Find conversations by words, channel, period, state, tag or assignee; export them as CSV | `conversations:read` |
+| `list_team_members` | Teammates a conversation can be assigned to | `conversations:read` |
+| `take_over_conversation`, `reply_to_conversation`, `hand_back_to_chatbot`, `resolve_conversation` | Answer a visitor yourself and hand back to the AI agent (WhatsApp: within 24 hours of the visitor's last message) | `conversations:write` |
+| `assign_conversation`, `tag_conversation` | Assign a conversation to a teammate; add tags | `conversations:write` |
 | `list_leads`, `get_lead` | Leads the AI agents captured | `leads:read` |
 | `update_lead` | Change a lead's details or mark it converted | `leads:write` |
 | `delete_lead` | Delete a lead | `leads:delete` |
-| `list_knowledge_sources`, `get_knowledge_source` | What an AI agent knows and its processing status | `knowledge:read` |
-| `add_text_knowledge`, `add_website_knowledge`, `update_knowledge_source`, `refresh_knowledge_source` | Teach an AI agent a text, a page or a whole site | `knowledge:write` |
+| `list_knowledge_sources`, `get_knowledge_source`, `list_missing_answers`, `list_approved_answers` | What an AI agent knows, what it could not answer, and the answers sent word for word | `knowledge:read` |
+| `add_text_knowledge`, `add_website_knowledge`, `add_file_knowledge`, `update_knowledge_source`, `refresh_knowledge_source` | Teach an AI agent a text, a page, a whole site, or a document (manual, PDF) from a public link | `knowledge:write` |
+| `add_approved_answer` | An answer sent word for word when visitors ask that question | `knowledge:write` |
 | `delete_knowledge_source` | Remove a source | `knowledge:delete` |
 
 Every tool says whether it only reads, may overwrite or remove data (`destructiveHint`), or reaches

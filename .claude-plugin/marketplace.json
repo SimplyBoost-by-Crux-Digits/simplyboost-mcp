@@ -1,0 +1,32 @@
+{
+  "name": "simplyboost",
+  "owner": {
+    "name": "Crux Digits B.V. (SimplyBoost)",
+    "email": "hello@simplyboost.io",
+    "url": "https://simplyboost.io"
+  },
+  "description": "SimplyBoost AI customer support agents in Claude: the SimplyBoost plugin by Crux Digits B.V.",
+  "plugins": [
+    {
+      "name": "simplyboost",
+      "source": "./claude",
+      "description": "AI customer support agents on your website, WhatsApp, Instagram, Messenger, email, Microsoft Teams and phone. From Claude: ask your agents and see their sources, see how they did, search, assign, tag and answer the conversations waiting for your team, follow up leads, and keep their knowledge up to date.",
+      "version": "1.0.0",
+      "homepage": "https://simplyboost.io/mcp",
+      "license": "MIT",
+      "keywords": [
+        "ai support agent",
+        "customer support",
+        "customer service",
+        "whatsapp",
+        "instagram",
+        "microsoft teams",
+        "helpdesk",
+        "leads",
+        "knowledge base",
+        "dealer network",
+        "order status"
+      ]
+    }
+  ]
+}
