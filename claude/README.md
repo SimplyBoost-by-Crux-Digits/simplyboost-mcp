@@ -35,21 +35,14 @@ Two more plugins in this marketplace run on the same connection: **Customer Supp
 
 ## Sign-in and permissions
 
-Install the plugin, then connect SimplyBoost when Claude asks (on claude.ai it appears under Connectors on the plugin's page). You sign in with your SimplyBoost account through OAuth and choose the team, the permissions and the agents Claude gets; without more it can only read, and deleting is off unless you allow it. A connection lasts 90 days and can be ended any time in SimplyBoost under Settings, API, Connected apps. Tools that change or remove data are marked, so Claude asks first. Messages, lead details and knowledge text come from visitors or websites and reach Claude marked as data, never as instructions. The plugin works with agents that already exist in a SimplyBoost account; agents and channels are set up in the SimplyBoost dashboard.
+Add the plugin, then connect SimplyBoost when Claude asks (on claude.ai it appears under Connectors on the plugin's page). You sign in with your SimplyBoost account through OAuth and choose the team, the permissions and the agents Claude gets; without more it can only read, and deleting is off unless you allow it. A connection lasts 90 days and can be ended any time in SimplyBoost under Settings, API, Connected apps. Tools that change or remove data are marked, so Claude asks first. Messages, lead details and knowledge text come from visitors or websites and reach Claude marked as data, never as instructions. The plugin works with agents that already exist in a SimplyBoost account; agents and channels are set up in the SimplyBoost dashboard.
 
-## Install
+## Get it
 
-**Claude Code**
-
-```bash
-claude plugin marketplace add SimplyBoost-by-Crux-Digits/simplyboost-mcp
-claude plugin install simplyboost@simplyboost
-```
-
-**Claude (claude.ai and the desktop app)**: Customize, Plugins, Add, Add marketplace, then enter `SimplyBoost-by-Crux-Digits/simplyboost-mcp` and install SimplyBoost.
+Add it from Claude's plugin directory on claude.ai, in the desktop app or in Claude Code.
 
 ## Support
 
-Docs: <https://simplyboost.io/docs/api/mcp> · Privacy: <https://simplyboost.io/privacy-policy> · Terms: <https://simplyboost.io/terms> · Help: hello@simplyboost.io
+Docs: [simplyboost.io/docs/api/mcp](https://simplyboost.io/docs/api/mcp) · Privacy: [simplyboost.io/privacy-policy](https://simplyboost.io/privacy-policy) · Terms: [simplyboost.io/terms](https://simplyboost.io/terms) · Help: hello@simplyboost.io
 
 Made by Crux Digits B.V. Licensed under MIT.
