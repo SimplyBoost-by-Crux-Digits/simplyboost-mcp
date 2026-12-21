@@ -1,0 +1,20 @@
+{
+  "name": "simplyboost-sales",
+  "displayName": "Sales Skills by SimplyBoost",
+  "version": "1.0.0",
+  "description": "For sales teams, dealer networks and account managers: a daily digest of the leads your SimplyBoost AI agent captured on your website, WhatsApp and Instagram, hot-lead handoffs to reps and dealers, call prep from the lead's own conversation, buying signals in chats, follow-ups and a weekly pipeline report.",
+  "author": {
+    "name": "Crux Digits B.V. (SimplyBoost)",
+    "email": "hello@simplyboost.io",
+    "url": "https://simplyboost.io"
+  },
+  "homepage": "https://simplyboost.io/mcp",
+  "repository": "https://github.com/SimplyBoost-by-Crux-Digits/simplyboost-mcp",
+  "license": "MIT",
+  "keywords": ["sales", "lead generation", "lead digest", "lead qualification", "call prep", "pipeline report", "dealer network", "whatsapp leads", "website chatbot leads", "revops", "simplyboost"],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://simplyboost.io/privacy-policy",
+  "supportUrl": "https://simplyboost.io/contact",
+  "documentationUrl": "https://simplyboost.io/docs/api/mcp",
+  "termsOfServiceUrl": "https://simplyboost.io/terms"
+}

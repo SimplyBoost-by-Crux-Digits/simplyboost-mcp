@@ -5,13 +5,13 @@
     "email": "hello@simplyboost.io",
     "url": "https://simplyboost.io"
   },
-  "description": "SimplyBoost AI customer support agents in Claude: the SimplyBoost plugin by Crux Digits B.V.",
+  "description": "SimplyBoost AI customer support agents in Claude: the core plugin plus skills for support and sales teams, by Crux Digits B.V.",
   "plugins": [
     {
       "name": "simplyboost",
       "source": "./claude",
       "description": "AI customer support agents on your website, WhatsApp, Instagram, Messenger, email, Microsoft Teams and phone. From Claude: ask your agents and see their sources, see how they did, search, assign, tag and answer the conversations waiting for your team, follow up leads, and keep their knowledge up to date.",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "homepage": "https://simplyboost.io/mcp",
       "license": "MIT",
       "keywords": [
@@ -26,6 +26,48 @@
         "knowledge base",
         "dealer network",
         "order status"
+      ]
+    },
+    {
+      "name": "simplyboost-customer-support",
+      "source": "./customer-support",
+      "description": "For support and customer service teams running a SimplyBoost AI support agent: work the handover queue on WhatsApp, email, Instagram and web chat, write the shift handoff and the weekly support report, find knowledge gaps, fix wrong answers and roll out policy changes.",
+      "version": "1.0.0",
+      "homepage": "https://simplyboost.io/mcp",
+      "license": "MIT",
+      "keywords": [
+        "customer support",
+        "customer service",
+        "help desk",
+        "support report",
+        "shift handoff",
+        "knowledge base",
+        "whatsapp support",
+        "cx",
+        "support operations",
+        "ai support agent",
+        "simplyboost"
+      ]
+    },
+    {
+      "name": "simplyboost-sales",
+      "source": "./sales",
+      "description": "For sales teams, dealer networks and account managers: a daily digest of the leads your SimplyBoost AI agent captured on your website, WhatsApp and Instagram, hot-lead handoffs to reps and dealers, call prep from the lead's own conversation, buying signals in chats, follow-ups and a weekly pipeline report.",
+      "version": "1.0.0",
+      "homepage": "https://simplyboost.io/mcp",
+      "license": "MIT",
+      "keywords": [
+        "sales",
+        "lead generation",
+        "lead digest",
+        "lead qualification",
+        "call prep",
+        "pipeline report",
+        "dealer network",
+        "whatsapp leads",
+        "website chatbot leads",
+        "revops",
+        "simplyboost"
       ]
     }
   ]

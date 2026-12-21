@@ -2,7 +2,7 @@
 
 Run your [SimplyBoost](https://simplyboost.io) AI customer support agents from Claude. SimplyBoost agents answer customers, dealers and trade buyers on your website, WhatsApp, Instagram DMs and comments, Messenger, email, Microsoft Teams and the phone, from your own manuals and procedures, and hand a conversation to your team when it needs a person.
 
-This plugin connects Claude to SimplyBoost's MCP server (`https://get-api.simplyboost.io/api/v1/mcp`) and adds five skills.
+This plugin connects Claude to SimplyBoost's MCP server (`https://get-api.simplyboost.io/api/v1/mcp`) and adds eleven skills.
 
 ## What you can do in Claude
 
@@ -22,6 +22,16 @@ This plugin connects Claude to SimplyBoost's MCP server (`https://get-api.simply
 | `lead-follow-up` | Which leads to contact first and why |
 | `fix-missing-answers` | Find what an agent could not answer and add the missing knowledge |
 | `test-agent` | Ask an agent a set of real questions and check the answers and sources |
+| `agent-checkup` | A health check of an agent's setup, channels, knowledge and last week, with the fixes ranked |
+| `teach-agent` | Add a procedure, page, help center or manual, wait until it is ready and test it |
+| `conversation-insights` | What customers ask about, by theme, channel and period, from the conversations themselves |
+| `helpdesk` | Work the handed-over conversations, WhatsApp's 24-hour window first, and reply on their own channel |
+| `multi-agent` | Compare agents per brand, country, language or audience |
+| `switch-to-simplyboost` | Move a help center, FAQs and saved replies from Intercom, Zendesk, Tidio, Trengo, Chatbase and others |
+
+## For support and sales teams
+
+Two more plugins in this marketplace run on the same connection: **Customer Support Skills by SimplyBoost** (`simplyboost-customer-support`: support report, shift handoff, knowledge gaps, policy changes, the handover queue) and **Sales Skills by SimplyBoost** (`simplyboost-sales`: lead digest, hot-lead handoff, call prep, buying signals, pipeline report).
 
 ## Sign-in and permissions
 

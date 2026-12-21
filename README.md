@@ -23,16 +23,23 @@ knowledge, up to 500 tool calls a day. Full guide: <https://simplyboost.io/docs/
 **Claude** (claude.ai and the desktop app): Settings → Connectors → Add custom connector, paste the
 address above, then sign in.
 
-**Claude plugin** (the server plus five skills: weekly review, lead follow-up, fixing missing answers,
-testing an agent, getting started). Claude Code:
+**Claude plugins**, all three on the same server:
+
+- **SimplyBoost** ([`claude/`](./claude)): eleven skills, including an agent checkup, teaching an agent, conversation insights, the helpdesk queue, comparing agents and switching from another tool.
+- **Customer Support Skills by SimplyBoost** ([`customer-support/`](./customer-support)): support report, shift handoff, knowledge gaps, policy changes, helpdesk.
+- **Sales Skills by SimplyBoost** ([`sales/`](./sales)): lead digest, hot-lead handoff, call prep, buying signals, pipeline report.
+
+Claude Code:
 
 ```bash
 claude plugin marketplace add SimplyBoost-by-Crux-Digits/simplyboost-mcp
 claude plugin install simplyboost@simplyboost
+claude plugin install simplyboost-customer-support@simplyboost
+claude plugin install simplyboost-sales@simplyboost
 ```
 
 On claude.ai and the desktop app: Customize → Plugins → Add → Add marketplace →
-`SimplyBoost-by-Crux-Digits/simplyboost-mcp`. The plugin lives in [`claude/`](./claude).
+`SimplyBoost-by-Crux-Digits/simplyboost-mcp`, then install the plugins you want.
 
 **Claude Code** (server only)
 

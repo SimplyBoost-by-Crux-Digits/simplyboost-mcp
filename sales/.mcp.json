@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "simplyboost": {
+      "type": "http",
+      "url": "https://get-api.simplyboost.io/api/v1/mcp"
+    }
+  }
+}
